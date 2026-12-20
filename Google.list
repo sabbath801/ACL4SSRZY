@@ -105,3 +105,19 @@ DOMAIN-SUFFIX,gitlab.net
 DOMAIN-SUFFIX,gitlab-static.net
 # 3. 特殊完整域名精准匹配（国内 CDN / 资源加速节点）
 DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
+# 1. 核心关键字兜底（一网打尽所有包含CDN jsdelivr 的衍生服务）
+DOMAIN-SUFFIX,jsdelivr.com
+#talkatone域名规则
+DOMAIN-SUFFIX,agkn.com
+DOMAIN-SUFFIX,cohere.com
+DOMAIN-SUFFIX,inmobi.com
+DOMAIN-SUFFIX,ip-api.com
+DOMAIN-SUFFIX,kochava.com
+DOMAIN-SUFFIX,mobilefuse.com
+DOMAIN-SUFFIX,talkatone.com
+DOMAIN-SUFFIX,tktn.at
+DOMAIN-SUFFIX,tktn.be
+DOMAIN-SUFFIX,ooma.com
+DOMAIN-SUFFIX,smdex.com
+DOMAIN,talk.google.com
+DOMAIN,talkatone.zendesk.com
