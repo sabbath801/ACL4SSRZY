@@ -1,7 +1,6 @@
 # ==========================================
 # Apple & Beats 完整生态补全及兜底规则
 # ==========================================
-
 # 1. 核心关键字一网打尽（之前所有被截断的、以及未来新增的各种 beats、apple 变体域名全部在这里完美命中）
 DOMAIN-KEYWORD,apple
 DOMAIN-KEYWORD,itunes
@@ -20,7 +19,6 @@ DOMAIN-KEYWORD,applewatch
 DOMAIN-KEYWORD,swift
 DOMAIN-KEYWORD,webkit
 DOMAIN-KEYWORD,webobjects
-
 # 2. 补全截断部分中涉及的独立第三方 CDN、数据统计与托管服务后缀
 DOMAIN-SUFFIX,aaplimg.com
 DOMAIN-SUFFIX,appsto.re
@@ -33,7 +31,6 @@ DOMAIN-SUFFIX,cups.org
 DOMAIN-SUFFIX,foundationdb.org
 DOMAIN-SUFFIX,servicetalk.io
 DOMAIN-SUFFIX,takegoto.com
-
 # 3. 补充前面截断列表中的特殊精准长域名
 DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
 DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com
