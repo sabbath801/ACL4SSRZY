@@ -20,12 +20,13 @@ IP-CIDR6,fc00::/7,no-resolve
 IP-CIDR6,fe80::/10,no-resolve
 IP-CIDR6,fd00::/8,no-resolve
 # 自定义补充
-DOMAIN-SUFFIX,jnfw.cc
+DOMAIN-SUFFIX,hd.jnfw.cc
 DOMAIN-SUFFIX,dangbei.net
 DOMAIN-SUFFIX,eastmoney.com
 DOMAIN-SUFFIX,dftzj.com
 DOMAIN-SUFFIX,gh-proxy.org
 DOMAIN-SUFFIX,weavatar.com
+DOMAIN-SUFFIX,qingyingyong.net
 DOMAIN-KEYWORD,miyaip
 #TIKTOK国内IP检测
 DOMAIN-SUFFIX,yhgfb-cn-static.com
